@@ -89,6 +89,12 @@ The Streamlit entry point (`app.py`) and the CLI share a LangGraph engine. The P
 - agentforge/memory.py uses cosine similarity over all-minilm vectors of normalized task labels, or lexical Jaccard similarity. It considers the latest 500 lessons per customer and method, returning up to three at similarity 0.5 or higher. Failure codes map to concise guidance combined with observed verified tool sequences. Only recovered runs that pass verification can add lessons. The database records source run, model, task, outcome and timestamp. Duplicate task and failure pairs are suppressed per owner and method. This establishes successful recovery, without proving which action caused success. No model suggestions are persisted. Reset removes that customer's lessons across methods. Memory off bypasses reads and writes.
 - agentforge/__main__.py runs the CLI. data/shop.sqlite holds local state. --db selects another file. data/runs.jsonl contains run IDs, model, tool events, synthetic IDs and results, checks, failures, timing and available usage. Prompts, customer names, headers, credentials, raw exceptions and reasoning are excluded. Use only synthetic data. Memory reset leaves traces and business records intact.
 
+## MIT License
+
+Copyright (c) 2026 Anvisha A. Jawanjal
+
+The [MIT License](LICENSE) applies only to original AgentForge material that Anvisha A. Jawanjal has the right to license. Third-party software, models, datasets and other materials remain subject to their own licenses and notices.
+
 ## Experiments
 
 For the Stage 2 benchmark see [EXPERIMENTS.md](EXPERIMENTS.md). Run
