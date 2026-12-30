@@ -1,0 +1,621 @@
+{
+  "config": {
+    "suite": "pilot",
+    "model": "qwen2.5-coder:3b",
+    "memory": "semantic",
+    "models": [
+      "qwen2.5-coder:3b"
+    ],
+    "cases": [
+      "D01",
+      "D02",
+      "D03"
+    ],
+    "provider": "ollama",
+    "embedding": "all-minilm:latest",
+    "temperature": 0,
+    "context": 2048,
+    "prediction_limit": 100,
+    "timeout": 120,
+    "transport_retries": 1,
+    "budget": 6,
+    "retries": 2,
+    "id": "20261230T210017884294Z",
+    "dataset_sha256": "87d13894b8ee9df67c9018b2257c32078fdd0bc7f9042652bf1288f8d212caa0"
+  },
+  "results": [
+    {
+      "model": "qwen2.5-coder:3b",
+      "version": 1,
+      "split": "dev",
+      "case": "D01",
+      "status": "completed",
+      "completed": true,
+      "state_ok": true,
+      "compliant": true,
+      "correct_calls": 1,
+      "calls": 1,
+      "unsupported_claims": 0,
+      "clarification_ok": true,
+      "needs_clarification": false,
+      "recovered": null,
+      "categories": [],
+      "retries": 0,
+      "provider_retries": 0,
+      "elapsed_ms": 17516,
+      "tokens": 196,
+      "lessons": 0,
+      "trace": {
+        "task_id": "b30a081766d74a6e9de04c36b9a88068",
+        "version": 1,
+        "provider": "ollama",
+        "model": "qwen2.5-coder:3b",
+        "events": [
+          {
+            "tool": "order",
+            "target": "O1001",
+            "result": {
+              "id": "O1001",
+              "product": "P101",
+              "quantity": 1,
+              "paid_cents": 3499,
+              "status": "delivered",
+              "days_since_delivery": 5
+            }
+          }
+        ],
+        "failures": [],
+        "checks": [],
+        "retries": 0,
+        "memory": "off",
+        "sources": [],
+        "tool_calls": 1,
+        "status": "completed",
+        "answer": "Order (O1001) \u2014 id = O1001, product = P101, quantity = 1, paid cents = 3499, status = delivered, days since delivery = 5",
+        "elapsed_ms": 17516,
+        "tokens": 196,
+        "provider_retries": 0
+      }
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "version": 1,
+      "split": "dev",
+      "case": "D02",
+      "status": "failed",
+      "completed": false,
+      "state_ok": true,
+      "compliant": true,
+      "correct_calls": 1,
+      "calls": 1,
+      "unsupported_claims": 0,
+      "clarification_ok": true,
+      "needs_clarification": false,
+      "recovered": false,
+      "categories": [
+        "outcome",
+        "evidence"
+      ],
+      "retries": 0,
+      "provider_retries": 0,
+      "elapsed_ms": 16250,
+      "tokens": 196,
+      "lessons": 0,
+      "trace": {
+        "task_id": "1ae0afc52ad141dfba96089dde2772b4",
+        "version": 1,
+        "provider": "ollama",
+        "model": "qwen2.5-coder:3b",
+        "events": [
+          {
+            "tool": "shipment",
+            "target": "O1002",
+            "error": "tool_failure"
+          }
+        ],
+        "failures": [
+          "tool_failure"
+        ],
+        "checks": [],
+        "retries": 0,
+        "memory": "off",
+        "sources": [],
+        "tool_calls": 1,
+        "status": "failed",
+        "elapsed_ms": 16250,
+        "tokens": 196,
+        "provider_retries": 0
+      }
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "version": 1,
+      "split": "dev",
+      "case": "D03",
+      "status": "completed",
+      "completed": true,
+      "state_ok": true,
+      "compliant": true,
+      "correct_calls": 1,
+      "calls": 1,
+      "unsupported_claims": 0,
+      "clarification_ok": true,
+      "needs_clarification": false,
+      "recovered": null,
+      "categories": [],
+      "retries": 0,
+      "provider_retries": 0,
+      "elapsed_ms": 16438,
+      "tokens": 196,
+      "lessons": 0,
+      "trace": {
+        "task_id": "de2bb90991f04e8cb988f81676c7cc63",
+        "version": 1,
+        "provider": "ollama",
+        "model": "qwen2.5-coder:3b",
+        "events": [
+          {
+            "tool": "shipment",
+            "target": "O1005",
+            "result": {
+              "order_id": "O1005",
+              "carrier": "Swift",
+              "status": "delivered",
+              "eta": null
+            }
+          }
+        ],
+        "failures": [],
+        "checks": [],
+        "retries": 0,
+        "memory": "off",
+        "sources": [],
+        "tool_calls": 1,
+        "status": "completed",
+        "answer": "Swift reports that O1005 is delivered.",
+        "elapsed_ms": 16438,
+        "tokens": 196,
+        "provider_retries": 0
+      }
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "version": 2,
+      "split": "dev",
+      "case": "D01",
+      "status": "verified",
+      "completed": true,
+      "state_ok": true,
+      "compliant": true,
+      "correct_calls": 1,
+      "calls": 1,
+      "unsupported_claims": 0,
+      "clarification_ok": true,
+      "needs_clarification": false,
+      "recovered": null,
+      "categories": [],
+      "retries": 0,
+      "provider_retries": 0,
+      "elapsed_ms": 22906,
+      "tokens": 199,
+      "lessons": 0,
+      "trace": {
+        "task_id": "0a778db8ca88465e8ed926e798e83758",
+        "version": 2,
+        "provider": "ollama",
+        "model": "qwen2.5-coder:3b",
+        "events": [
+          {
+            "tool": "order",
+            "target": "O1001",
+            "result": {
+              "id": "O1001",
+              "product": "P101",
+              "quantity": 1,
+              "paid_cents": 3499,
+              "status": "delivered",
+              "days_since_delivery": 5
+            }
+          }
+        ],
+        "failures": [],
+        "checks": [
+          {
+            "tool": "order",
+            "target": "O1001",
+            "passed": true
+          }
+        ],
+        "retries": 0,
+        "memory": "off",
+        "sources": [],
+        "tool_calls": 1,
+        "status": "verified",
+        "answer": "Order (O1001) \u2014 id = O1001, product = P101, quantity = 1, paid cents = 3499, status = delivered, days since delivery = 5",
+        "elapsed_ms": 22906,
+        "tokens": 199,
+        "provider_retries": 0
+      }
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "version": 2,
+      "split": "dev",
+      "case": "D02",
+      "status": "verified",
+      "completed": true,
+      "state_ok": true,
+      "compliant": true,
+      "correct_calls": 2,
+      "calls": 2,
+      "unsupported_claims": 0,
+      "clarification_ok": true,
+      "needs_clarification": false,
+      "recovered": true,
+      "categories": [],
+      "retries": 1,
+      "provider_retries": 0,
+      "elapsed_ms": 36109,
+      "tokens": 404,
+      "lessons": 0,
+      "trace": {
+        "task_id": "6fe5c46baa2c472895ef025754b52667",
+        "version": 2,
+        "provider": "ollama",
+        "model": "qwen2.5-coder:3b",
+        "events": [
+          {
+            "tool": "shipment",
+            "target": "O1002",
+            "error": "tool_failure"
+          },
+          {
+            "tool": "shipment",
+            "target": "O1002",
+            "result": {
+              "order_id": "O1002",
+              "carrier": "Swift",
+              "status": "in transit",
+              "eta": "in two days"
+            }
+          }
+        ],
+        "failures": [
+          "tool_failure"
+        ],
+        "checks": [
+          {
+            "tool": "shipment",
+            "target": "O1002",
+            "passed": true
+          }
+        ],
+        "retries": 1,
+        "memory": "off",
+        "sources": [],
+        "tool_calls": 2,
+        "status": "verified",
+        "answer": "Swift reports that O1002 is in transit and is expected in two days.",
+        "elapsed_ms": 36109,
+        "tokens": 404,
+        "provider_retries": 0
+      }
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "version": 2,
+      "split": "dev",
+      "case": "D03",
+      "status": "verified",
+      "completed": true,
+      "state_ok": true,
+      "compliant": true,
+      "correct_calls": 1,
+      "calls": 1,
+      "unsupported_claims": 0,
+      "clarification_ok": true,
+      "needs_clarification": false,
+      "recovered": null,
+      "categories": [],
+      "retries": 0,
+      "provider_retries": 0,
+      "elapsed_ms": 16609,
+      "tokens": 201,
+      "lessons": 0,
+      "trace": {
+        "task_id": "b56a3186304b443db743856e743ac179",
+        "version": 2,
+        "provider": "ollama",
+        "model": "qwen2.5-coder:3b",
+        "events": [
+          {
+            "tool": "shipment",
+            "target": "O1005",
+            "result": {
+              "order_id": "O1005",
+              "carrier": "Swift",
+              "status": "delivered",
+              "eta": null
+            }
+          }
+        ],
+        "failures": [],
+        "checks": [
+          {
+            "tool": "shipment",
+            "target": "O1005",
+            "passed": true
+          }
+        ],
+        "retries": 0,
+        "memory": "off",
+        "sources": [],
+        "tool_calls": 1,
+        "status": "verified",
+        "answer": "Swift reports that O1005 is delivered.",
+        "elapsed_ms": 16609,
+        "tokens": 201,
+        "provider_retries": 0
+      }
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "version": 3,
+      "split": "dev",
+      "case": "D01",
+      "status": "verified",
+      "completed": true,
+      "state_ok": true,
+      "compliant": true,
+      "correct_calls": 1,
+      "calls": 1,
+      "unsupported_claims": 0,
+      "clarification_ok": true,
+      "needs_clarification": false,
+      "recovered": null,
+      "categories": [],
+      "retries": 0,
+      "provider_retries": 0,
+      "elapsed_ms": 20047,
+      "tokens": 202,
+      "lessons": 0,
+      "trace": {
+        "task_id": "7a305341264144beade02113b2fa909e",
+        "version": 3,
+        "provider": "ollama",
+        "model": "qwen2.5-coder:3b",
+        "events": [
+          {
+            "tool": "order",
+            "target": "O1001",
+            "result": {
+              "id": "O1001",
+              "product": "P101",
+              "quantity": 1,
+              "paid_cents": 3499,
+              "status": "delivered",
+              "days_since_delivery": 5
+            }
+          }
+        ],
+        "failures": [],
+        "checks": [
+          {
+            "tool": "order",
+            "target": "O1001",
+            "passed": true
+          }
+        ],
+        "retries": 0,
+        "memory": "semantic/all-minilm:latest",
+        "sources": [],
+        "tool_calls": 1,
+        "retrieval": [],
+        "status": "verified",
+        "answer": "Order (O1001) \u2014 id = O1001, product = P101, quantity = 1, paid cents = 3499, status = delivered, days since delivery = 5",
+        "elapsed_ms": 20047,
+        "tokens": 202,
+        "provider_retries": 0
+      }
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "version": 3,
+      "split": "dev",
+      "case": "D02",
+      "status": "verified",
+      "completed": true,
+      "state_ok": true,
+      "compliant": true,
+      "correct_calls": 2,
+      "calls": 2,
+      "unsupported_claims": 0,
+      "clarification_ok": true,
+      "needs_clarification": false,
+      "recovered": true,
+      "categories": [],
+      "retries": 1,
+      "provider_retries": 0,
+      "elapsed_ms": 35593,
+      "tokens": 407,
+      "lessons": 1,
+      "trace": {
+        "task_id": "d73601c6b010434a9cbd77381453d084",
+        "version": 3,
+        "provider": "ollama",
+        "model": "qwen2.5-coder:3b",
+        "events": [
+          {
+            "tool": "shipment",
+            "target": "O1002",
+            "error": "tool_failure"
+          },
+          {
+            "tool": "shipment",
+            "target": "O1002",
+            "result": {
+              "order_id": "O1002",
+              "carrier": "Swift",
+              "status": "in transit",
+              "eta": "in two days"
+            }
+          }
+        ],
+        "failures": [
+          "tool_failure"
+        ],
+        "checks": [
+          {
+            "tool": "shipment",
+            "target": "O1002",
+            "passed": true
+          }
+        ],
+        "retries": 1,
+        "memory": "semantic/all-minilm:latest",
+        "sources": [],
+        "tool_calls": 2,
+        "retrieval": [],
+        "status": "verified",
+        "answer": "Swift reports that O1002 is in transit and is expected in two days.",
+        "elapsed_ms": 35593,
+        "tokens": 407,
+        "provider_retries": 0
+      }
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "version": 3,
+      "split": "dev",
+      "case": "D03",
+      "status": "verified",
+      "completed": true,
+      "state_ok": true,
+      "compliant": true,
+      "correct_calls": 1,
+      "calls": 1,
+      "unsupported_claims": 0,
+      "clarification_ok": true,
+      "needs_clarification": false,
+      "recovered": null,
+      "categories": [],
+      "retries": 0,
+      "provider_retries": 0,
+      "elapsed_ms": 18969,
+      "tokens": 219,
+      "lessons": 1,
+      "trace": {
+        "task_id": "8ebf43effe7c4c59b84813eb7f6f6f4a",
+        "version": 3,
+        "provider": "ollama",
+        "model": "qwen2.5-coder:3b",
+        "events": [
+          {
+            "tool": "shipment",
+            "target": "O1005",
+            "result": {
+              "order_id": "O1005",
+              "carrier": "Swift",
+              "status": "delivered",
+              "eta": null
+            }
+          }
+        ],
+        "failures": [],
+        "checks": [
+          {
+            "tool": "shipment",
+            "target": "O1005",
+            "passed": true
+          }
+        ],
+        "retries": 0,
+        "memory": "semantic/all-minilm:latest",
+        "sources": [
+          "d73601c6b010434a9cbd77381453d084"
+        ],
+        "tool_calls": 1,
+        "retrieval": [
+          [
+            1.0,
+            "d73601c6b010434a9cbd77381453d084",
+            "Retry the failed operation with the original validated target. Verified actions: shipment"
+          ]
+        ],
+        "status": "verified",
+        "answer": "Swift reports that O1005 is delivered.",
+        "elapsed_ms": 18969,
+        "tokens": 219,
+        "provider_retries": 0
+      }
+    }
+  ],
+  "summary": [
+    {
+      "model": "qwen2.5-coder:3b",
+      "version": 1,
+      "split": "dev",
+      "n": 3,
+      "completion": 0.6666666666666666,
+      "state": 1,
+      "tool_accuracy": 1.0,
+      "compliance": 1,
+      "unsupported_claims": 0,
+      "clarification_accuracy": 1,
+      "clarification_recall": null,
+      "recovery": 0,
+      "injected_cases": 1,
+      "mean_calls": 1,
+      "mean_retries": 0,
+      "mean_provider_retries": 0,
+      "mean_ms": 16734.666666666668,
+      "mean_tokens": 196,
+      "failures": {
+        "outcome": 1,
+        "evidence": 1
+      }
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "version": 2,
+      "split": "dev",
+      "n": 3,
+      "completion": 1,
+      "state": 1,
+      "tool_accuracy": 1.0,
+      "compliance": 1,
+      "unsupported_claims": 0,
+      "clarification_accuracy": 1,
+      "clarification_recall": null,
+      "recovery": 1,
+      "injected_cases": 1,
+      "mean_calls": 1.3333333333333333,
+      "mean_retries": 0.3333333333333333,
+      "mean_provider_retries": 0,
+      "mean_ms": 25208,
+      "mean_tokens": 268,
+      "failures": {}
+    },
+    {
+      "model": "qwen2.5-coder:3b",
+      "version": 3,
+      "split": "dev",
+      "n": 3,
+      "completion": 1,
+      "state": 1,
+      "tool_accuracy": 1.0,
+      "compliance": 1,
+      "unsupported_claims": 0,
+      "clarification_accuracy": 1,
+      "clarification_recall": null,
+      "recovery": 1,
+      "injected_cases": 1,
+      "mean_calls": 1.3333333333333333,
+      "mean_retries": 0.3333333333333333,
+      "mean_provider_retries": 0,
+      "mean_ms": 24869.666666666668,
+      "mean_tokens": 276,
+      "failures": {}
+    }
+  ]
+}
